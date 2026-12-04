@@ -1,0 +1,7694 @@
+[
+  {
+    "id": "nautiko-chrono-white",
+    "name": "Nautiko | Chrono White",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-chrono-white",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-nautilus-cream-2-3-48576",
+    "name": "Nautiko | Cream",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-nautilus-cream-2-3-48576",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "tudeiko-chrono-pink",
+    "name": "Tudeiko | Chrono Pink",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/tudeiko-chrono-pink",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-arabic-royal-blue",
+    "name": "Seikojust | Arabic Royal Blue",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-arabic-royal-blue",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-ice-blue-arabic-copia-25-03784",
+    "name": "Seikojust | Arabic Cosmos",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-ice-blue-arabic-copia-25-03784",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-green-roman-copy",
+    "name": "Seikojust | Royal Green Arabic",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-green-roman-copy",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-green-roman",
+    "name": "Seikojust | Green Roman",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": "Нет в наличии",
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-green-roman",
+    "sourcePrice": null,
+    "kind": "watch",
+    "unavailable": true,
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-pink",
+    "name": "Seikojust | Pink",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-pink",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-black-arabic",
+    "name": "Seikojust | Black Arabic",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-black-arabic",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-datejust-roman-silver-25-07458",
+    "name": "Seikojust | Roman Silver",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-datejust-roman-silver-25-07458",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-champagne",
+    "name": "Seikojust | Champagne",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-champagne",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-yellow-gold-white-arabic",
+    "name": "Seikojust | Daydate Yellow Gold - White Arabic",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-yellow-gold-white-arabic",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-classic-black",
+    "name": "Seikojust | Daydate Classic Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-classic-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-arabic-deep-grey",
+    "name": "Seikojust | Daydate Arabic Deep Grey",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-arabic-deep-grey",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-rose-gold-white-arabic",
+    "name": "Seikojust | Daydate Rose Gold - White Arabic",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-rose-gold-white-arabic",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-rose-gold-chocolate-arabic",
+    "name": "Seikojust | Daydate Rose Gold - Chocolate Arabic",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-rose-gold-chocolate-arabic",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-white",
+    "name": "Santeiko | White",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-white",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "oysteiko-explorer-black",
+    "name": "Oysteiko Explorer Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/oysteiko-explorer-black",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "oysteiko-tiffany-blue",
+    "name": "Oysteiko Tiffany Blue",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/oysteiko-tiffany-blue",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-white-open-heart-78340",
+    "name": "Nautiko | White Open Heart",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-white-open-heart-78340",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-sky-dweller-ice-blue",
+    "name": "Seikojust | Sky Dweller Ice Blue",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-sky-dweller-ice-blue",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-sky-dweller-min-green-25-32890",
+    "name": "Seikojust | Sky Dweller Mint Green",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-sky-dweller-min-green-25-32890",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-sky-dweller-black",
+    "name": "Seikojust | Sky Dweller Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-sky-dweller-black",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-gmt-silver-gold-25-07865",
+    "name": "GMTeiko | Silver | Gold",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-gmt-silver-gold-25-07865",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "gmteiko-rose-gold-rootbeer",
+    "name": "GMTeiko | Rose Gold Rootbeer",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/gmteiko-rose-gold-rootbeer",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "gmteiko-gold",
+    "name": "GMTeiko | Gold",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/gmteiko-gold",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-gmt-coke-25-08214",
+    "name": "GMTeiko | Coke",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-gmt-coke-25-08214",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "gmteiko-sprite",
+    "name": "GMTeiko | Sprite",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/gmteiko-sprite",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "out_of_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "gmteiko-rootbeer",
+    "name": "GMTeiko | Rootbeer",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/gmteiko-rootbeer",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "gmteiko-pepsi",
+    "name": "GMTeiko | Pepsi",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/gmteiko-pepsi",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "gmteiko-batman",
+    "name": "GMTeiko | Batman",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/gmteiko-batman",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "gmteiko-bruce-wayne",
+    "name": "GMTeiko | Bruce Wayne",
+    "price": 209990,
+    "oldPrice": 249990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/gmteiko-bruce-wayne",
+    "sourcePrice": 379.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€329.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-rose-gold",
+    "name": "Seikomariner | Rose Gold",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-rose-gold",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-vintage",
+    "name": "Seikomariner | Vintage",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-vintage",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-kermit",
+    "name": "Seikomariner | Kermit",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-kermit",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-submariner-blue-two-tone-25-85349",
+    "name": "Seikomariner | Blue (Two Tones)",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-submariner-blue-two-tone-25-85349",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-hulk",
+    "name": "Seikomariner | Hulk",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-hulk",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-silver",
+    "name": "Seikomariner | Silver",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-silver",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-black",
+    "name": "Seikomariner | Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-black",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-deepsea",
+    "name": "Seikomariner | Deepsea",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-deepsea",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-rose-gold-black",
+    "name": "Seikomariner | Rose Gold - Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-rose-gold-black",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomariner-steel-black",
+    "name": "Seikomariner | Steel Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomariner-steel-black",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-panda-copia-25",
+    "name": "Seitona | Arabic Black",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-panda-copia-25",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-arabic-royal-blue",
+    "name": "Seitona | Arabic Royal Blue",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-arabic-royal-blue",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-arabic-royal-blue-copia-25",
+    "name": "Seitona | Arabic Rose Gold",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-arabic-royal-blue-copia-25",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-arabic-ice-blue",
+    "name": "Seitona | Arabic Ice Blue",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-arabic-ice-blue",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-black-white",
+    "name": "Seitona | Black - White",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-black-white",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-silver-blue-1",
+    "name": "Seitona | Silver - Blue",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-silver-blue-1",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-daytona-gold-green-dial-25",
+    "name": "Seitona | Gold - Green",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-daytona-gold-green-dial-25",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-silver-gold-white",
+    "name": "Seitona | Silver - Gold (White)",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-silver-gold-white",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-daytona-silver-green-25",
+    "name": "Seitona | Silver - Green",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-daytona-silver-green-25",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-rose-gold-rainbow",
+    "name": "Seitona | Rose Gold Rainbow",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-rose-gold-rainbow",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-daytona-champagne-25",
+    "name": "Seitona | Champagne",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-daytona-champagne-25",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-daytona-chocolate-25",
+    "name": "Seitona | Chocolate",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-daytona-chocolate-25",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-platinum",
+    "name": "Seitona | Platinum",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-platinum",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-royal-blue",
+    "name": "Seitona | Royal Blue",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-royal-blue",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-black-panda",
+    "name": "Seitona | Black Panda",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-black-panda",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-ice-blue",
+    "name": "Seitona | Ice Blue",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-ice-blue",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-rose-gold",
+    "name": "Seitona | Rose Gold",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-rose-gold",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "seitona-panda",
+    "name": "Seitona | Panda",
+    "price": 179990,
+    "oldPrice": 199990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seitona-panda",
+    "sourcePrice": 319.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€279.99",
+        "regularPrice": "€309.99"
+      }
+    ]
+  },
+  {
+    "id": "speedseiko-snoopy-blue",
+    "name": "Speedseiko | Snoopy Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/speedseiko-snoopy-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "speedseiko-black",
+    "name": "Speedseiko | Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/speedseiko-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seikomaster-blue",
+    "name": "Seikomaster | Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikomaster-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-seamaster-james-bond-007-25",
+    "name": "Seikomaster | James Bond 007",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-seamaster-james-bond-007-25",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-white-arabic-textured",
+    "name": "Seikojust | White Arabic Textured",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-white-arabic-textured",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "out_of_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-ice-blue-arabic",
+    "name": "Seikojust | Ice Blue Arabic",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-ice-blue-arabic",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-datejust-roman-ice-blue-25-04365",
+    "name": "Seikojust | Ice Blue Roman",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-datejust-roman-ice-blue-25-04365",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-roman-champagne",
+    "name": "Seikojust | Roman Champagne",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-roman-champagne",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-rose-gold-chocolate",
+    "name": "Seikojust | Daydate Rose Gold Chocolate",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-rose-gold-chocolate",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-classic-black",
+    "name": "Seikojust | Classic Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-classic-black",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-datejust-chocolate-crystals-rose-gold-25-76538",
+    "name": "Seikojust | Chocolate Crystals | Rose Gold",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-datejust-chocolate-crystals-rose-gold-25-76538",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-wimbledon-two-tone",
+    "name": "Seikojust | Wimbledon (Two Tone)",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-wimbledon-two-tone",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-datejust-wimbledon-25-04896",
+    "name": "Seikojust | Wimbledon",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-datejust-wimbledon-25-04896",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-mint-green",
+    "name": "Seikojust | Mint Green",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-mint-green",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      },
+      {
+        "name": "Size (mm)",
+        "values": [
+          "36",
+          "39"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "S Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 36",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "36"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo / 39",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          },
+          {
+            "name": "Size (mm)",
+            "value": "39"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-mint-green",
+    "name": "Seikojust | Daydate Mint Green",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-mint-green",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "seikojust-daydate-royal-blue",
+    "name": "Seikojust | Daydate Royal Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikojust-daydate-royal-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-arabic-blue",
+    "name": "Royal Seikoak | Arabic Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-arabic-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-arabic-brown",
+    "name": "Royal Seikoak | Arabic Brown",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-arabic-brown",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-arabic-black",
+    "name": "Royal Seikoak | Arabic Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-arabic-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-green",
+    "name": "Royal Seikoak | Green",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-green",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-arabic-ice-blue",
+    "name": "Royal Seikoak | Arabic Ice Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-arabic-ice-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-olive-green",
+    "name": "Royal Seikoak | Olive Green",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-olive-green",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-chrono-green",
+    "name": "Royal Seikoak | Chrono Green",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-chrono-green",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-rose-gold-black",
+    "name": "Royal Seikoak | Rose Gold Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-rose-gold-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-chrono-black",
+    "name": "Royal Seikoak | Chrono Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-chrono-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-skeleton-full-black",
+    "name": "Royal Seikoak | Skeleton Full Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-skeleton-full-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-chrono-panda",
+    "name": "Royal Seikoak | Chrono Panda",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-chrono-panda",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-chrono-triple-black",
+    "name": "Royal Seikoak | Chrono Triple Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-chrono-triple-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-ice-blue",
+    "name": "Royal Seikoak | Ice Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-ice-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-arabic-black-red-copia-25-04952",
+    "name": "Royal Seikoak | White Iced Out",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-arabic-black-red-copia-25-04952",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-yellow-gold",
+    "name": "Royal Seikoak | Yellow Gold",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-yellow-gold",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-rose-gold-skeleton",
+    "name": "Royal Seikoak | Rose Gold Skeleton",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-rose-gold-skeleton",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-chrono-blue",
+    "name": "Royal Seikoak | Chrono Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-chrono-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-white",
+    "name": "Royal Seikoak | White",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-white",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-black",
+    "name": "Royal Seikoak | Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-black",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-royal-oak-skeleton-78965",
+    "name": "Royal Seikoak | Skeleton",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-royal-oak-skeleton-78965",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "royal-seikoak-blue",
+    "name": "Royal Seikoak | Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/royal-seikoak-blue",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "tudeiko-pelagos-black",
+    "name": "Tudeiko | Pelagos Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/tudeiko-pelagos-black",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "tudeiko-pelagos-blue",
+    "name": "Tudeiko | Pelagos Blue",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/tudeiko-pelagos-blue",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "tudeiko-chrono-blue",
+    "name": "Tudeiko | Chrono Blue",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/tudeiko-chrono-blue",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-arabic-white",
+    "name": "Santeiko | Arabic White",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-arabic-white",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-arabic-fck-9-78451",
+    "name": "Santeiko | Arabic Fck 9 to 5",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-arabic-fck-9-78451",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-black-fck-9-to-5",
+    "name": "Santeiko | Black Fck 9 to 5",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-black-fck-9-to-5",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-black-ghost-arabic",
+    "name": "Santeiko | Black Ghost Arabic",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-black-ghost-arabic",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-white-fck-9-68754",
+    "name": "Santeiko | White Skeleton",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-white-fck-9-68754",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-white-fck-9-to-5",
+    "name": "Santeiko | White Fck 9 to 5",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-white-fck-9-to-5",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-white-blue-leather",
+    "name": "Santeiko | White Blue Leather",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-white-blue-leather",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-gold-silver",
+    "name": "Santeiko | Gold - Silver",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-gold-silver",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-black",
+    "name": "Santeiko | Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-black",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-rose-gold-brown",
+    "name": "Santeiko | Rose Gold - Brown",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-rose-gold-brown",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "santeiko-white-brown-leather",
+    "name": "Santeiko | White Brown Leather",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/santeiko-white-brown-leather",
+    "sourcePrice": 339.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€299.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "prxeiko-black",
+    "name": "PRXeiko | Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/prxeiko-black",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "out_of_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "prxeiko-ice-blue",
+    "name": "PRXeiko | Ice Blue",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/prxeiko-ice-blue",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "out_of_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "paneiko-brown-leather",
+    "name": "Paneiko | Brown Leather",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/paneiko-brown-leather",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "paneiko-black-rubber",
+    "name": "Paneiko | Black Rubber",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/paneiko-black-rubber",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "paneiko-sand-leather",
+    "name": "Paneiko | Sand Leather",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/paneiko-sand-leather",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-aquanaut-silver-2-3",
+    "name": "Seikonaut | Silver",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-aquanaut-silver-2-3",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-aquanaut-tiffany-metallic-blue-2-3",
+    "name": "Seikonaut | Tiffany Metallic Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-aquanaut-tiffany-metallic-blue-2-3",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-aquanaut-brown-2-3",
+    "name": "Seikonaut | Brown",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-aquanaut-brown-2-3",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seikonaut-blue",
+    "name": "Seikonaut | Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikonaut-blue",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-aquanaut-green-25",
+    "name": "Seikonaut | Green",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-aquanaut-green-25",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seikonaut-brown-rose-gold",
+    "name": "Seikonaut | Brown (Rose Gold)",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seikonaut-brown-rose-gold",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-aquanaut-black-25",
+    "name": "Seikonaut | Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-aquanaut-black-25",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-arabic-rose-gold-white",
+    "name": "Nautiko | Arabic Rose Gold - White",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-arabic-rose-gold-white",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-arabic-rose-gold-white-78564",
+    "name": "Nautiko | Minimalist Silver",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-arabic-rose-gold-white-78564",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-arabic-tiffany-blue",
+    "name": "Nautiko | Arabic Tiffany Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-arabic-tiffany-blue",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-chrono-black",
+    "name": "Nautiko | Chrono Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-chrono-black",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-nautilus-skeleton-2-3-68754",
+    "name": "Nautiko | Skeleton",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-nautilus-skeleton-2-3-68754",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "seiko-mod-nautilus-rose-gold-toyal-blue-2-3-87546",
+    "name": "Nautiko | Rose Gold Royal Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/seiko-mod-nautilus-rose-gold-toyal-blue-2-3-87546",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-white",
+    "name": "Nautiko | White",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-white",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-metallic-green",
+    "name": "Nautiko | Metallic Green",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-metallic-green",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-brown",
+    "name": "Nautiko | Brown",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-brown",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "unavailable",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-arabic-rose-gold-chocolate",
+    "name": "Nautiko | Arabic Rose Gold - Chocolate",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-arabic-rose-gold-chocolate",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-rose-gold-black",
+    "name": "Nautiko | Rose Gold Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-rose-gold-black",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-olive-green-open-movement",
+    "name": "Nautiko | Olive Green Open Movement",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-olive-green-open-movement",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-black",
+    "name": "Nautiko | Black",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-black",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-rose-gold-brown",
+    "name": "Nautiko | Rose Gold Brown",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-rose-gold-brown",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-black-open-movement",
+    "name": "Nautiko | Black Open Movement",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-black-open-movement",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-tiffany-blue",
+    "name": "Nautiko | Tiffany Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-tiffany-blue",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-royal-blue",
+    "name": "Nautiko | Royal Blue",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-royal-blue",
+    "sourcePrice": 349.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "nautiko-rose-gold-chocolate-open-heart",
+    "name": "Nautiko | Rose Gold Chocolate Open Heart",
+    "price": 199990,
+    "oldPrice": 239990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/nautiko-rose-gold-chocolate-open-heart",
+    "sourcePrice": 359.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€309.99",
+        "regularPrice": "€369.99"
+      }
+    ]
+  },
+  {
+    "id": "hubleiko-big-bang-rose-gold",
+    "name": "Hubleiko | Big Bang Rose Gold",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/hubleiko-big-bang-rose-gold",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "out_of_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": false,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "hubleiko-big-bang-skeleton-3-64352",
+    "name": "Hubleiko | Big Bang Skeleton",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/hubleiko-big-bang-skeleton-3-64352",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "hubleiko-big-bang-black",
+    "name": "Hubleiko | Big Bang Black",
+    "price": 189990,
+    "oldPrice": 219990,
+    "tag": null,
+    "sourceUrl": "https://www.moddys-watches.com/products/hubleiko-big-bang-black",
+    "sourcePrice": 329.99,
+    "kind": "watch",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Logo",
+        "values": [
+          "S Logo",
+          "No Logo"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "S Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "S Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      },
+      {
+        "title": "No Logo",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Logo",
+            "value": "No Logo"
+          }
+        ],
+        "salePrice": "€289.99",
+        "regularPrice": "€349.99"
+      }
+    ]
+  },
+  {
+    "id": "extra-strap-fee",
+    "name": "Extra strap fee",
+    "price": 0,
+    "oldPrice": 19990,
+    "tag": "Доп. опция",
+    "sourceUrl": "https://www.moddys-watches.com/products/extra-strap-fee",
+    "sourcePrice": 0.0,
+    "kind": "addon",
+    "availability": "in_stock",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "Default Title",
+        "available": true,
+        "selectedOptions": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "salePrice": "€0.00",
+        "regularPrice": "€26.95"
+      }
+    ]
+  }
+]

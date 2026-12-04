@@ -1,0 +1,2087 @@
+{
+  "models": [
+    {
+      "id": "seikomariner",
+      "family": "Seikomariner",
+      "title": "Seikomariner Configurator",
+      "sourceUrl": "https://www.moddys-watches.com/products/new-master-4",
+      "layerOrder": [
+        "QUESTION-98tduq",
+        "QUESTION-98stpe",
+        "QUESTION-98u4pu",
+        "QUESTION-98t7qa",
+        "QUESTION-98uf02",
+        "QUESTION-98v2ia",
+        "QUESTION-5ovcdm"
+      ],
+      "defaults": {
+        "QUESTION-98stpe": "ANSWER-98sx2a",
+        "QUESTION-98tduq": "ANSWER-98th7m",
+        "QUESTION-98u4pu": "ANSWER-98v6gi",
+        "QUESTION-98t7qa": "ANSWER-98tb36",
+        "QUESTION-98uf02": "ANSWER-98uicy",
+        "QUESTION-98v2ia": "ANSWER-163qyc",
+        "QUESTION-5ovcdm": "ANSWER-5ovfqi"
+      },
+      "logicRules": [
+        {
+          "whenQuestionId": "QUESTION-98u4pu",
+          "whenOptionIds": [
+            "ANSWER-0thpdo",
+            "ANSWER-0thsqk",
+            "ANSWER-5ow2uy"
+          ],
+          "thenQuestionId": "QUESTION-5ovcdm",
+          "hide": true,
+          "forceId": "ANSWER-5ovpt6"
+        }
+      ],
+      "questions": [
+        {
+          "id": "QUESTION-98stpe",
+          "name": "Case",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-98sx2a",
+              "name": "Brushed Silver",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98sx2a.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98sx2a-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98t74y",
+              "name": "Brushed Rose Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98t74y.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98t74y-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98tahu",
+              "name": "Brushed Yellow Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98tahu.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98tahu-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98vmv6",
+              "name": "Brushed Black",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98vmv6.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-98vmv6-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04odss",
+              "name": "Brushed Silver / Yellow Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04odss.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04odss-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04oh5o",
+              "name": "Brushed Silver / Rose Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04oh5o.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04oh5o-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04okik",
+              "name": "Polished Rose Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04okik.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04okik-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04or8c",
+              "name": "Polished Silver",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04or8c.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98stpe/ANSWER-04or8c-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-98t7qa",
+          "name": "Bezel",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-98tb36",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tb36.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tb36-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98tl5u",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tl5u.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tl5u-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98toiq",
+              "name": "Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98toiq.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98toiq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98ubn6",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98ubn6.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98ubn6-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98trvm",
+              "name": "Batman",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98trvm.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98trvm-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98u8aa",
+              "name": "Bruce Wayne",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u8aa.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u8aa-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98u8o2",
+              "name": "Pepsi",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u8o2.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u8o2-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98tyle",
+              "name": "Coke",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tyle.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tyle-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98tv8i",
+              "name": "Submariner",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tv8i.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98tv8i-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98u1ya",
+              "name": "Turquoise",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u1ya.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u1ya-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98u5b6",
+              "name": "Green Sub",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u5b6.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98u5b6-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98uc0y",
+              "name": "Blue Sub",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98uc0y.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-98uc0y-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04o3q4",
+              "name": "Rootbeer",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-04o3q4.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-04o3q4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04o730",
+              "name": "Blue Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-04o730.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-04o730-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04oafw",
+              "name": "Black Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-04oafw.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-04oafw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zaee",
+              "name": "Black Arabic",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67zaee.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67zaee-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zdra",
+              "name": "Joker Arabic",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67zdra.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67zdra-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zh46",
+              "name": "Blue 3D",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67zh46.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67zh46-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67znty",
+              "name": "White Arabic",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67znty.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98t7qa/ANSWER-67znty-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-98tduq",
+          "name": "Bracelet",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-98th7m",
+              "name": "Jubilee",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98th7m.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98th7m-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98traa",
+              "name": "Oyster Matt",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98traa.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98traa-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98tun6",
+              "name": "Oyster Polished",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98tun6.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98tun6-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98ty02",
+              "name": "Black Rubber",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98ty02.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98ty02-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98suaq",
+              "name": "Jubilee Rose gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98suaq.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98suaq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98sxnm",
+              "name": "Oyster Rose Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98sxnm.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98sxnm-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98t10i",
+              "name": "Jubilee Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98t10i.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98t10i-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98t4de",
+              "name": "Oyster Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98t4de.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98t4de-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98vn8y",
+              "name": "Jubilee Black",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vn8y.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vn8y-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98vqlu",
+              "name": "Oyster Black",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vqlu.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vqlu-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98vq82",
+              "name": "Silver / Rose Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vq82.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vq82-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98vtky",
+              "name": "Silver / Yellow Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vtky.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-98vtky-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zr6u",
+              "name": "White Rubber",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-67zr6u.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-67zr6u-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zujq",
+              "name": "Red Rubber",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-67zujq.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-67zujq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-68019i",
+              "name": "Green Rubber",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-68019i.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-68019i-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6804me",
+              "name": "Orange Rubber",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-6804me.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-6804me-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6807za",
+              "name": "Yellow Rubber",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-6807za.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-6807za-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680bc6",
+              "name": "Brown Rubber",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-680bc6.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98tduq/ANSWER-680bc6-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-98u4pu",
+          "name": "Dial",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-98v6gi",
+              "name": "Blue Midnight",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-98v6gi.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-98v6gi-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98vgj6",
+              "name": "Green",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-98vgj6.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-98vgj6-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5ov5nu",
+              "name": "Tiffany Blue",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ov5nu.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ov5nu-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98vjw2",
+              "name": "Bronze",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-98vjw2.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-98vjw2-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rb8s0",
+              "name": "Pink",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rb8s0.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rb8s0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rb228",
+              "name": "Wimbledon",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rb228.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rb228-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9raomo",
+              "name": "Magenta",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9raomo.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9raomo-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rarzk",
+              "name": "Grey",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rarzk.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rarzk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5ouyy2",
+              "name": "Orange",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ouyy2.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ouyy2-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0thpdo",
+              "name": "Skeleton Silver",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-0thpdo.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-0thpdo-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0thsqk",
+              "name": "Skeleton Black",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-0thsqk.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-0thsqk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5ov90q",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ov90q.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ov90q-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5ow2uy",
+              "name": "Arabic Black",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ow2uy.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-5ow2uy-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9ravcg",
+              "name": "Dark Grey",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9ravcg.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9ravcg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rb5f4",
+              "name": "Olive",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rb5f4.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rb5f4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rbfhs",
+              "name": "Black Yellow Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rbfhs.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rbfhs-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rbiuo",
+              "name": "Black Rose Gold",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rbiuo.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98u4pu/ANSWER-9rbiuo-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-98uf02",
+          "name": "Hands",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-98uicy",
+              "name": "Classic Silver",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-98uicy.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-98uicy-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163k8k",
+              "name": "Yellow Gold Mercedes",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163k8k.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163k8k-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162n1g",
+              "name": "Red Mercedes",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162n1g.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162n1g-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162qec",
+              "name": "Blue Mercedes",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162qec.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162qec-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162tr8",
+              "name": "Green Mercedes",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162tr8.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162tr8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162x44",
+              "name": "Orange Mercedes",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162x44.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-162x44-thumb.webp"
+            },
+            {
+              "id": "ANSWER-1630h0",
+              "name": "Purple Mercedes",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-1630h0.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-1630h0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-16376s",
+              "name": "Yellow Gold Nautilus",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-16376s.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-16376s-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163ajo",
+              "name": "Black Nautilus",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163ajo.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163ajo-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163dwk",
+              "name": "Rose Gold Nautilus",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163dwk.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163dwk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163h9g",
+              "name": "Black Datejust",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163h9g.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163h9g-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163dis",
+              "name": "Yellow Gold Datejust",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163dis.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163dis-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163gvo",
+              "name": "Rose Gold Datejust",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163gvo.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98uf02/ANSWER-163gvo-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-98v2ia",
+          "name": "Second Hand",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-163qyc",
+              "name": "Black Lightning",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-163qyc.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-163qyc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163ub8",
+              "name": "Red Lightning",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-163ub8.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-163ub8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163xo4",
+              "name": "Green Lightning",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-163xo4.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-163xo4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-1629tg",
+              "name": "Blue Lightning",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-1629tg.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-1629tg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162d6c",
+              "name": "Yellow Lightning",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162d6c.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162d6c-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162gj8",
+              "name": "Rose Gold Lightning",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162gj8.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162gj8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162jw4",
+              "name": "Yellow Gold Lightning",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162jw4.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162jw4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162qlw",
+              "name": "Black Line",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162qlw.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162qlw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162tys",
+              "name": "Yellow Gold Line",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162tys.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162tys-thumb.webp"
+            },
+            {
+              "id": "ANSWER-162xbo",
+              "name": "Rose Gold Line",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162xbo.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-98v2ia/ANSWER-162xbo-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-5ovcdm",
+          "name": "Magnifying Glass",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-5ovfqi",
+              "name": "With Magnifier",
+              "image": "/assets/moddy-configurators/seikomariner/QUESTION-5ovcdm/ANSWER-5ovfqi.webp",
+              "thumb": "/assets/moddy-configurators/seikomariner/QUESTION-5ovcdm/ANSWER-5ovfqi-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5ovpt6",
+              "name": "Without Magnifier",
+              "image": null,
+              "thumb": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nautiko",
+      "family": "Nautiko",
+      "title": "Nautiko NH35",
+      "sourceUrl": "https://www.moddys-watches.com/products/new-nautiko-2",
+      "layerOrder": [
+        "QUESTION-0thwb0",
+        "QUESTION-0thw3g",
+        "QUESTION-0tgp18",
+        "QUESTION-0tj0lo",
+        "QUESTION-0tidos"
+      ],
+      "defaults": {
+        "QUESTION-0thw3g": "ANSWER-0thzgc",
+        "QUESTION-0tgp18": "ANSWER-0tgse4",
+        "QUESTION-0thwb0": "ANSWER-0thznw",
+        "QUESTION-0tj0lo": "ANSWER-0tjhe4",
+        "QUESTION-0tidos": "ANSWER-0tik0s"
+      },
+      "logicRules": [
+        {
+          "whenQuestionId": "QUESTION-0thw3g",
+          "whenOptionIds": [
+            "ANSWER-0thzgc"
+          ],
+          "thenQuestionId": "QUESTION-0thwb0",
+          "blockIds": [
+            "ANSWER-0ti9qk",
+            "ANSWER-0tid3g"
+          ]
+        },
+        {
+          "whenQuestionId": "QUESTION-0thw3g",
+          "whenOptionIds": [
+            "ANSWER-0ti9j0"
+          ],
+          "thenQuestionId": "QUESTION-0thwb0",
+          "blockIds": [
+            "ANSWER-0thznw",
+            "ANSWER-0tid3g"
+          ]
+        },
+        {
+          "whenQuestionId": "QUESTION-0thw3g",
+          "whenOptionIds": [
+            "ANSWER-0ticvw"
+          ],
+          "thenQuestionId": "QUESTION-0thwb0",
+          "blockIds": [
+            "ANSWER-0thznw",
+            "ANSWER-0ti9qk"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "QUESTION-0thw3g",
+          "name": "Case",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-0thzgc",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thw3g/ANSWER-0thzgc.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thw3g/ANSWER-0thzgc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0ti9j0",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thw3g/ANSWER-0ti9j0.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thw3g/ANSWER-0ti9j0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0ticvw",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thw3g/ANSWER-0ticvw.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thw3g/ANSWER-0ticvw-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0thwb0",
+          "name": "Bracelet",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-0thznw",
+              "name": "Steel Silver",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0thznw.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0thznw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0ti9qk",
+              "name": "Steel Rose Gold",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0ti9qk.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0ti9qk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tid3g",
+              "name": "Steel Black",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tid3g.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tid3g-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tiggc",
+              "name": "Leather Black",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tiggc.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tiggc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tijt8",
+              "name": "Leather Brown",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tijt8.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tijt8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tin64",
+              "name": "Leather Blue",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tin64.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tin64-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tiqj0",
+              "name": "Rubber Black",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tiqj0.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tiqj0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0titvw",
+              "name": "Rubber Brown",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0titvw.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0titvw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tix8s",
+              "name": "Rubber Green",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tix8s.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-0tix8s-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680leu",
+              "name": "Rubber Blue",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-680leu.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0thwb0/ANSWER-680leu-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0tgp18",
+          "name": "Dial",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-0tgse4",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0tgse4.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0tgse4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tgyq4",
+              "name": "Brown",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0tgyq4.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0tgyq4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0th230",
+              "name": "Blue",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0th230.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0th230-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0thm8c",
+              "name": "Green",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thm8c.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thm8c-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0th5fw",
+              "name": "Grey",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0th5fw.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0th5fw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0thc5o",
+              "name": "White",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thc5o.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thc5o-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0thfik",
+              "name": "Green Open",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thfik.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thfik-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0thivg",
+              "name": "Black Open",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thivg.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thivg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0thpl8",
+              "name": "Blue Open",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thpl8.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tgp18/ANSWER-0thpl8-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0tj0lo",
+          "name": "Hands",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-0tjhe4",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-0tjhe4.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-0tjhe4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tj3yk",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-0tj3yk.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-0tj3yk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tjkr0",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-0tjkr0.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-0tjkr0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67z0x2",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-67z0x2.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tj0lo/ANSWER-67z0x2-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0tidos",
+          "name": "Second Hand",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-0tik0s",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-0tik0s.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-0tik0s-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tindo",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-0tindo.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-0tindo-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tiqqk",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-0tiqqk.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-0tiqqk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67z49y",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-67z49y.webp",
+              "thumb": "/assets/moddy-configurators/nautiko/QUESTION-0tidos/ANSWER-67z49y-thumb.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seikojust",
+      "family": "Seikojust",
+      "title": "Seikojust NH35",
+      "sourceUrl": "https://www.moddys-watches.com/products/new-datejust-4",
+      "layerOrder": [
+        "QUESTION-5gtkst",
+        "QUESTION-5guet9",
+        "QUESTION-5gtegt",
+        "QUESTION-5gty8d",
+        "QUESTION-5gubnx",
+        "QUESTION-98sms2"
+      ],
+      "defaults": {
+        "QUESTION-5guet9": "ANSWER-5gui65",
+        "QUESTION-5gtegt": "ANSWER-98rp76",
+        "QUESTION-5gtkst": "ANSWER-5gto5p",
+        "QUESTION-5gty8d": "ANSWER-5gu1l9",
+        "QUESTION-5gubnx": "ANSWER-98su36",
+        "QUESTION-98sms2": "ANSWER-98sq4y",
+        "QUESTION-9rc9ps": "ANSWER-9rcd2o"
+      },
+      "logicRules": [
+        {
+          "whenQuestionId": "QUESTION-5gtegt",
+          "whenOptionIds": [
+            "ANSWER-98q4hu",
+            "ANSWER-98rfia",
+            "ANSWER-6fmgbh"
+          ],
+          "thenQuestionId": "QUESTION-98sms2",
+          "onlyIds": [
+            "ANSWER-98r902"
+          ],
+          "forceId": "ANSWER-98r902"
+        }
+      ],
+      "questions": [
+        {
+          "id": "QUESTION-5guet9",
+          "name": "Case",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-5gui65",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5gui65.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5gui65-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5guvt9",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5guvt9.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5guvt9-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5guz65",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5guz65.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5guz65-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gv2j1",
+              "name": "Silver / Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5gv2j1.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5gv2j1-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gup3h",
+              "name": "Silver / Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5gup3h.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-5gup3h-thumb.webp"
+            },
+            {
+              "id": "ANSWER-682gzq",
+              "name": "Silver / Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682gzq.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682gzq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-682kcm",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682kcm.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682kcm-thumb.webp"
+            },
+            {
+              "id": "ANSWER-682npi",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682npi.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682npi-thumb.webp"
+            },
+            {
+              "id": "ANSWER-682r2e",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682r2e.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682r2e-thumb.webp"
+            },
+            {
+              "id": "ANSWER-682ufa",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682ufa.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682ufa-thumb.webp"
+            },
+            {
+              "id": "ANSWER-682xs6",
+              "name": "Silver / Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682xs6.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-682xs6-thumb.webp"
+            },
+            {
+              "id": "ANSWER-683152",
+              "name": "Silver / Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-683152.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5guet9/ANSWER-683152-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-5gtkst",
+          "name": "Bracelet",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-5gto5p",
+              "name": "Jubilee",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gto5p.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gto5p-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gvte5",
+              "name": "President",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gvte5.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gvte5-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gvwr1",
+              "name": "Oyster",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gvwr1.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gvwr1-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gw3gt",
+              "name": "Jubilee Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gw3gt.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gw3gt-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gw6tp",
+              "name": "President yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gw6tp.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gw6tp-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gwa6l",
+              "name": "Oyster Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gwa6l.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gwa6l-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gwdjh",
+              "name": "Jubilee Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gwdjh.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gwdjh-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gupot",
+              "name": "President Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gupot.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gupot-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gut1p",
+              "name": "Oyster Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gut1p.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gut1p-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5guwel",
+              "name": "Jubilee Silver / Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5guwel.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5guwel-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gusnx",
+              "name": "Oyster Silver / Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gusnx.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gusnx-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5guw0t",
+              "name": "Jubilee Silver / Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5guw0t.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5guw0t-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5guzdp",
+              "name": "Oyster Silver / Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5guzdp.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5guzdp-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gw03x",
+              "name": "Black Rubber",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gw03x.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-5gw03x-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tm3u4",
+              "name": "Leather",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-0tm3u4.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-0tm3u4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-681qpy",
+              "name": "Black Jubilee",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-681qpy.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-681qpy-thumb.webp"
+            },
+            {
+              "id": "ANSWER-681u2u",
+              "name": "President Black",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-681u2u.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-681u2u-thumb.webp"
+            },
+            {
+              "id": "ANSWER-681xfq",
+              "name": "Black Oyster",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-681xfq.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-681xfq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163o6s",
+              "name": "Red Rubber",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163o6s.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163o6s-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163rjo",
+              "name": "Green Rubber",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163rjo.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163rjo-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163uwk",
+              "name": "Orange Rubber",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163uwk.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163uwk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-163y9g",
+              "name": "Yellow Rubber",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163y9g.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-163y9g-thumb.webp"
+            },
+            {
+              "id": "ANSWER-1641mc",
+              "name": "Brown Rubber",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-1641mc.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-1641mc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-1644z8",
+              "name": "White Rubber",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-1644z8.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtkst/ANSWER-1644z8-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-5gtegt",
+          "name": "Dial",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-98rp76",
+              "name": "Black Circle",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rp76.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rp76-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rbwa8",
+              "name": "Black Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbwa8.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbwa8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rbzn4",
+              "name": "Black Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbzn4.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbzn4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98rsk2",
+              "name": "Blue",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rsk2.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rsk2-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rc300",
+              "name": "Blue Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rc300.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rc300-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98s5zm",
+              "name": "Turquoise Circle",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98s5zm.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98s5zm-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98rz9u",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rz9u.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rz9u-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98s2mq",
+              "name": "Orange Circle",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98s2mq.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98s2mq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rbpkg",
+              "name": "Magenta",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbpkg.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbpkg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rbm7k",
+              "name": "Olive Green",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbm7k.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbm7k-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rbsxc",
+              "name": "Wimbledon",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbsxc.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rbsxc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-9rcjsg",
+              "name": "Wimbledon Silver",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rcjsg.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-9rcjsg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98q4hu",
+              "name": "Arabic Special Black",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98q4hu.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98q4hu-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98rfia",
+              "name": "Who Cares ?",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rfia.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-98rfia-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6fmcyl",
+              "name": "Green Numbers",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmcyl.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmcyl-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6fmgbh",
+              "name": "Ace",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmgbh.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmgbh-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6fmjod",
+              "name": "Classic Black",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmjod.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmjod-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6fn76l",
+              "name": "Classic Grey",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fn76l.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fn76l-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6fmn19",
+              "name": "Line Black",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmn19.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmn19-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6fmtr1",
+              "name": "Special Silver",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmtr1.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gtegt/ANSWER-6fmtr1-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-5gty8d",
+          "name": "Hands",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-5gu1l9",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gty8d/ANSWER-5gu1l9.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gty8d/ANSWER-5gu1l9-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gw719",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gty8d/ANSWER-5gw719.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gty8d/ANSWER-5gw719-thumb.webp"
+            },
+            {
+              "id": "ANSWER-5gw0bh",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gty8d/ANSWER-5gw0bh.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gty8d/ANSWER-5gw0bh-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-5gubnx",
+          "name": "Second Hand",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-98su36",
+              "name": "Line Silver",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-98su36.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-98su36-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98sqqa",
+              "name": "Line Or Rose",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-98sqqa.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-98sqqa-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tl9m4",
+              "name": "Line Yellow Gold",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tl9m4.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tl9m4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tlcz0",
+              "name": "Lightning Silver",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tlcz0.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tlcz0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tlgbw",
+              "name": "Lightning Yellow",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tlgbw.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tlgbw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tljos",
+              "name": "Lightning red",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tljos.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-5gubnx/ANSWER-0tljos-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-98sms2",
+          "name": "Date",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-98sq4y",
+              "name": "With magnifier",
+              "image": "/assets/moddy-configurators/seikojust/QUESTION-98sms2/ANSWER-98sq4y.webp",
+              "thumb": "/assets/moddy-configurators/seikojust/QUESTION-98sms2/ANSWER-98sq4y-thumb.webp"
+            },
+            {
+              "id": "ANSWER-98r902",
+              "name": "Without magnifier",
+              "image": null,
+              "thumb": null
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-9rc9ps",
+          "name": "Size",
+          "inputType": "label",
+          "options": [
+            {
+              "id": "ANSWER-9rcd2o",
+              "name": "36mm",
+              "image": null,
+              "thumb": null
+            },
+            {
+              "id": "ANSWER-9rcgfk",
+              "name": "39mm",
+              "image": null,
+              "thumb": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seikonaut",
+      "family": "Seikonaut",
+      "title": "Seikonaut NH35",
+      "sourceUrl": "https://www.moddys-watches.com/products/new-seikonaut-2",
+      "layerOrder": [
+        "QUESTION-0tjv18",
+        "QUESTION-0tjavw",
+        "QUESTION-0tksm4",
+        "QUESTION-0tjv8s",
+        "QUESTION-0tkfe4"
+      ],
+      "defaults": {
+        "QUESTION-0tjavw": "ANSWER-0tje8s",
+        "QUESTION-0tjv18": "ANSWER-0tklwc",
+        "QUESTION-0tksm4": "ANSWER-0tji70",
+        "QUESTION-0tjv8s": "ANSWER-0tjylo",
+        "QUESTION-0tkfe4": "ANSWER-0tksto"
+      },
+      "logicRules": [],
+      "questions": [
+        {
+          "id": "QUESTION-0tjavw",
+          "name": "Case",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-0tje8s",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjavw/ANSWER-0tje8s.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjavw/ANSWER-0tje8s-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tjroc",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjavw/ANSWER-0tjroc.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjavw/ANSWER-0tjroc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-8ccvw2",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjavw/ANSWER-8ccvw2.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjavw/ANSWER-8ccvw2-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0tjv18",
+          "name": "Bracelet",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-0tklwc",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tklwc.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tklwc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tkijg",
+              "name": "Green",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkijg.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkijg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tkp98",
+              "name": "Brown",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkp98.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkp98-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tkbto",
+              "name": "Tiffany",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkbto.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkbto-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tkf6k",
+              "name": "Red",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkf6k.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tkf6k-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tk8gs",
+              "name": "Yellow",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tk8gs.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-0tk8gs-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zazq",
+              "name": "Royal Blue",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-67zazq.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-67zazq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zecm",
+              "name": "Orange",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-67zecm.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv18/ANSWER-67zecm-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0tksm4",
+          "name": "Dial",
+          "inputType": "largeradio",
+          "options": [
+            {
+              "id": "ANSWER-0tji70",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tji70.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tji70-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tl61o",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tl61o.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tl61o-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tkvz0",
+              "name": "Brown",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tkvz0.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tkvz0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tjljw",
+              "name": "Green",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjljw.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjljw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tjows",
+              "name": "Red",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjows.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjows-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tjs9o",
+              "name": "Yellow",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjs9o.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjs9o-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tjvmk",
+              "name": "Tiffany",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjvmk.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-0tjvmk-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zdyu",
+              "name": "Royal Blue",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-67zdyu.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-67zdyu-thumb.webp"
+            },
+            {
+              "id": "ANSWER-67zhbq",
+              "name": "Orange",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-67zhbq.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tksm4/ANSWER-67zhbq-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0tjv8s",
+          "name": "Hands",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-0tjylo",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv8s/ANSWER-0tjylo.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv8s/ANSWER-0tjylo-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6804ty",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv8s/ANSWER-6804ty.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv8s/ANSWER-6804ty-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680sc6",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv8s/ANSWER-680sc6.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tjv8s/ANSWER-680sc6-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-0tkfe4",
+          "name": "Second Hand",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-0tksto",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-0tksto.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-0tksto-thumb.webp"
+            },
+            {
+              "id": "ANSWER-0tkzjg",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-0tkzjg.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-0tkzjg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-6801h2",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-6801h2.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-6801h2-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680bjq",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680bjq.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680bjq-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680ewm",
+              "name": "Orange",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680ewm.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680ewm-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680i9i",
+              "name": "Blue",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680i9i.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680i9i-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680lme",
+              "name": "Red",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680lme.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680lme-thumb.webp"
+            },
+            {
+              "id": "ANSWER-680oza",
+              "name": "Yellow",
+              "image": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680oza.webp",
+              "thumb": "/assets/moddy-configurators/seikonaut/QUESTION-0tkfe4/ANSWER-680oza-thumb.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seikoak",
+      "family": "Seikoak",
+      "title": "Seikoak NH35",
+      "sourceUrl": "https://www.moddys-watches.com/products/royal-oak-configurator-1",
+      "layerOrder": [
+        "QUESTION-04u6mk",
+        "QUESTION-04t2jg",
+        "QUESTION-04uqzg",
+        "QUESTION-04vhuk",
+        "QUESTION-04vuwc"
+      ],
+      "defaults": {
+        "QUESTION-04u6mk": "ANSWER-04u9zg",
+        "QUESTION-04t2jg": "ANSWER-04t5wc",
+        "QUESTION-04uqzg": "ANSWER-04uucc",
+        "QUESTION-04vhuk": "ANSWER-04vl7g",
+        "QUESTION-04vuwc": "ANSWER-04u71o"
+      },
+      "logicRules": [
+        {
+          "whenQuestionId": "QUESTION-04u6mk",
+          "whenOptionIds": [
+            "ANSWER-04uk24",
+            "ANSWER-04sz6k"
+          ],
+          "thenQuestionId": "QUESTION-04t2jg",
+          "onlyIds": [
+            "ANSWER-04ttek",
+            "ANSWER-04u04c",
+            "ANSWER-04u6u4",
+            "ANSWER-04unmk"
+          ]
+        },
+        {
+          "whenQuestionId": "QUESTION-04u6mk",
+          "whenOptionIds": [
+            "ANSWER-04uk24",
+            "ANSWER-04sz6k"
+          ],
+          "thenQuestionId": "QUESTION-04vuwc",
+          "forceId": "ANSWER-04u71o"
+        },
+        {
+          "whenQuestionId": "QUESTION-04u6mk",
+          "whenOptionIds": [
+            "ANSWER-04u9zg",
+            "ANSWER-04ugbg",
+            "ANSWER-04ssgs",
+            "ANSWER-04svto"
+          ],
+          "thenQuestionId": "QUESTION-04t2jg",
+          "blockIds": [
+            "ANSWER-04ttek",
+            "ANSWER-04u04c",
+            "ANSWER-04u6u4",
+            "ANSWER-04unmk"
+          ]
+        },
+        {
+          "whenQuestionId": "QUESTION-04u6mk",
+          "whenOptionIds": [
+            "ANSWER-04u9zg",
+            "ANSWER-04ugbg",
+            "ANSWER-04ssgs",
+            "ANSWER-04svto"
+          ],
+          "thenQuestionId": "QUESTION-04vuwc",
+          "hide": true
+        }
+      ],
+      "questions": [
+        {
+          "id": "QUESTION-04u6mk",
+          "name": "Case",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04u9zg",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04u9zg.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04u9zg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04uk24",
+              "name": "Chrono Silver",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04uk24.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04uk24-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04ugbg",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04ugbg.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04ugbg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04ssgs",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04ssgs.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04ssgs-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04svto",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04svto.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04svto-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04sz6k",
+              "name": "Chrono Black",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04sz6k.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04u6mk/ANSWER-04sz6k-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04t2jg",
+          "name": "Dial",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04t5wc",
+              "name": "Black Rose Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04t5wc.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04t5wc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04tfz0",
+              "name": "Blue Rose Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tfz0.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tfz0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04tjbw",
+              "name": "Green Rose Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tjbw.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tjbw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04tmos",
+              "name": "White Rose Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tmos.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tmos-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04tq1o",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tq1o.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04tq1o-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04ttek",
+              "name": "Black Chrono",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04ttek.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04ttek-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04twrg",
+              "name": "Blue",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04twrg.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04twrg-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04u04c",
+              "name": "Blue Chrono",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04u04c.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04u04c-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04u3h8",
+              "name": "Green",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04u3h8.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04u3h8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04u6u4",
+              "name": "Panda Chrono",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04u6u4.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04u6u4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04ua70",
+              "name": "White",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04ua70.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04ua70-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04udjw",
+              "name": "Skeleton",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04udjw.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04udjw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04ugws",
+              "name": "Black Yellow Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04ugws.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04ugws-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04uk9o",
+              "name": "Ice Blue",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04uk9o.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04uk9o-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04unmk",
+              "name": "Green Chrono",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04unmk.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04t2jg/ANSWER-04unmk-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04uqzg",
+          "name": "Hands",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04uucc",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04uqzg/ANSWER-04uucc.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04uqzg/ANSWER-04uucc-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04v7rw",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04uqzg/ANSWER-04v7rw.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04uqzg/ANSWER-04v7rw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04vb4s",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04uqzg/ANSWER-04vb4s.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04uqzg/ANSWER-04vb4s-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04vhuk",
+          "name": "Second Hand",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04vl7g",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04vhuk/ANSWER-04vl7g.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04vhuk/ANSWER-04vl7g-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04vva4",
+              "name": "Yellow Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04vhuk/ANSWER-04vva4.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04vhuk/ANSWER-04vva4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04vyn0",
+              "name": "Rose Gold",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04vhuk/ANSWER-04vyn0.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04vhuk/ANSWER-04vyn0-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04vuwc",
+          "name": "Chrono Hand",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04u71o",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/seikoak/QUESTION-04vuwc/ANSWER-04u71o.webp",
+              "thumb": "/assets/moddy-configurators/seikoak/QUESTION-04vuwc/ANSWER-04u71o-thumb.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santeiko",
+      "family": "Santeiko",
+      "title": "Santeiko NH35",
+      "sourceUrl": "https://www.moddys-watches.com/products/santos-configurator-1",
+      "layerOrder": [
+        "QUESTION-04q8ks",
+        "QUESTION-04pyvw",
+        "QUESTION-04oy5o",
+        "QUESTION-04q2gc",
+        "QUESTION-04qpyk"
+      ],
+      "defaults": {
+        "QUESTION-04pyvw": "ANSWER-04q28s",
+        "QUESTION-04q8ks": "ANSWER-04okq4",
+        "QUESTION-04oy5o": "ANSWER-04p1ik",
+        "QUESTION-04q2gc": "ANSWER-04q5t8",
+        "QUESTION-04qpyk": "ANSWER-04r3e4"
+      },
+      "logicRules": [
+        {
+          "whenQuestionId": "QUESTION-04pyvw",
+          "whenOptionIds": [
+            "ANSWER-04q28s"
+          ],
+          "thenQuestionId": "QUESTION-04q8ks",
+          "forceId": "ANSWER-04okq4",
+          "onlyIds": [
+            "ANSWER-04okq4"
+          ]
+        },
+        {
+          "whenQuestionId": "QUESTION-04pyvw",
+          "whenOptionIds": [
+            "ANSWER-04qcbg"
+          ],
+          "thenQuestionId": "QUESTION-04q8ks",
+          "forceId": "ANSWER-04ouss",
+          "onlyIds": [
+            "ANSWER-04ouss"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "QUESTION-04pyvw",
+          "name": "Case",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04q28s",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04pyvw/ANSWER-04q28s.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04pyvw/ANSWER-04q28s-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04qcbg",
+              "name": "Silver / Gold",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04pyvw/ANSWER-04qcbg.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04pyvw/ANSWER-04qcbg-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04q8ks",
+          "name": "Strap",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04okq4",
+              "name": "Silver",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04q8ks/ANSWER-04okq4.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04q8ks/ANSWER-04okq4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04ouss",
+              "name": "Silver / Gold",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04q8ks/ANSWER-04ouss.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04q8ks/ANSWER-04ouss-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04oy5o",
+          "name": "Dial",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04p1ik",
+              "name": "White",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04p1ik.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04p1ik-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04pbl8",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pbl8.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pbl8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04pey4",
+              "name": "Blue",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pey4.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pey4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04pib0",
+              "name": "Skeleton",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pib0.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pib0-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04plnw",
+              "name": "Ice",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04plnw.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04plnw-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04pp0s",
+              "name": "9 - 5",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pp0s.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pp0s-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04psdo",
+              "name": "Brown",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04psdo.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04psdo-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04pvqk",
+              "name": "Green",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pvqk.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04oy5o/ANSWER-04pvqk-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04q2gc",
+          "name": "Hands",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04q5t8",
+              "name": "Blue",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04q2gc/ANSWER-04q5t8.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04q2gc/ANSWER-04q5t8-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04qj8s",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04q2gc/ANSWER-04qj8s.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04q2gc/ANSWER-04qj8s-thumb.webp"
+            }
+          ]
+        },
+        {
+          "id": "QUESTION-04qpyk",
+          "name": "Second Hands",
+          "inputType": "radio",
+          "options": [
+            {
+              "id": "ANSWER-04r3e4",
+              "name": "Blue",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04qpyk/ANSWER-04r3e4.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04qpyk/ANSWER-04r3e4-thumb.webp"
+            },
+            {
+              "id": "ANSWER-04r6r0",
+              "name": "Black",
+              "image": "/assets/moddy-configurators/santeiko/QUESTION-04qpyk/ANSWER-04r6r0.webp",
+              "thumb": "/assets/moddy-configurators/santeiko/QUESTION-04qpyk/ANSWER-04r6r0-thumb.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
